@@ -7,6 +7,7 @@
 <link rel="canonical" href="https://207studio.dev/stonewars/">
 <link rel="alternate" hreflang="en" href="https://207studio.dev/stonewars/">
 <link rel="alternate" hreflang="ko" href="https://207studio.dev/ko/stonewars/">
+<link rel="alternate" hreflang="x-default" href="https://207studio.dev/stonewars/">
 <title>StoneWars — Five in a row, with character</title>
 <meta property="og:type" content="website">
 <meta property="og:title" content="StoneWars — Five in a row, with character">
@@ -17,69 +18,42 @@
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="assets/icon.png">
 <!-- chrome:head:start -->
-<meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#0d1333" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#fdfcf8" media="(prefers-color-scheme: light)">
-<link rel="preload" href="/assets/fonts/dm-sans-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/assets/look.js"></script>
 <link rel="stylesheet" href="/assets/fonts/pretendard.css">
-<link rel="stylesheet" href="/assets/site-tokens.css">
-<link rel="stylesheet" href="/assets/site.css">
-<link rel="stylesheet" href="/assets/site-project.css">
+<link rel="stylesheet" href="/assets/site-tokens.css?v=20261230-6">
+<link rel="stylesheet" href="/assets/site.css?v=20261230-6">
+<link rel="stylesheet" href="/assets/site-project.css?v=20261230-6">
 <!-- chrome:head:end -->
 </head>
 <body class="project">
 <!-- chrome:top:start -->
 <a class="skip" href="#main">Skip to content</a>
-<div class="sky" aria-hidden="true"><b class="sky-tile sky-still"></b><i class="sky-a"><b class="sky-tile sky-star"></b><b class="sky-tile sky-dots"></b></i><i class="sky-b"><b class="sky-tile sky-star"></b><b class="sky-tile sky-dots"></b></i></div>
 <header class="head" data-head><div class="head-in">
-<a class="pill brand" href="/" aria-label="207 Studio"><span class="brand-star"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1c.4 5.6 2.6 8 11 11-8.4 3-10.6 5.4-11 11-.4-5.6-2.6-8-11-11 8.4-3 10.6-5.4 11-11z"/></svg></span><span class="brand-word">207 Studio</span></a>
-<nav class="pill head-nav" aria-label="Main navigation"><a href="/#work">Work</a><a href="/blog/">Writing</a><a href="/about/">About</a></nav>
-<span class="head-gap"></span>
-<a class="pill" href="/ko/stonewars/" lang="ko" hreflang="ko">한국어</a>
-<details class="menu" data-menu><summary class="round" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14M5 12h14M5 16h14"/></svg></summary>
-<div class="menu-pop">
-<div class="menu-nav-only"><a href="/#work">Work</a><a href="/blog/">Writing</a><a href="/about/">About</a></div>
-<p class="menu-label js-only">Look</p>
-<div class="seg js-only" role="group" aria-label="Look"><button type="button" data-look-set="system" aria-pressed="false">System</button><button type="button" data-look-set="paper" aria-pressed="false">Light</button><button type="button" data-look-set="night" aria-pressed="false">Night</button></div>
-<p class="menu-label">Studio</p>
-<a href="mailto:support@207studio.dev">Support</a><a href="/llms.txt">llms.txt</a>
-<p class="menu-label">Legal</p>
-<a href="/legal/privacy/">Privacy Policy</a><a href="/legal/terms/">Terms of Use</a><a href="/legal/refunds/">Refund Policy</a>
-</div></details></div></header>
+<div class="head-side"><a class="pill brand" href="/" aria-label="207 Studio"><span class="brand-mark"><img src="/assets/logo.svg" width="26" height="26" alt=""></span><span class="brand-word">207 Studio</span></a></div>
+<nav class="pill head-nav" aria-label="Main navigation"><a href="/#work">Apps</a><a href="/#classroom">Classroom</a><a href="/#open-source">Open source</a><a href="/blog/">Writing</a><a href="/about/">About</a></nav>
+<div class="head-side head-end"><a class="pill head-lang" href="/ko/stonewars/" lang="ko" hreflang="ko">한국어</a><button type="button" class="round head-look js-only" data-look-toggle aria-label="Switch between light and dark"><svg class="look-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.2A7.8 7.8 0 0 1 9.8 4.5a7.8 7.8 0 1 0 9.7 9.7z"/></svg><svg class="look-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.8"/><path d="M12 3.5v1.8M12 18.7v1.8M3.5 12h1.8M18.7 12h1.8M6 6l1.3 1.3M16.7 16.7 18 18M18 6l-1.3 1.3M7.3 16.7 6 18"/></svg></button><details class="menu menu-narrow" data-menu><summary class="round" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 9h15M4.5 15h15"/></svg></summary>
+<div class="menu-pop"><a href="/#work">Apps</a><a href="/#classroom">Classroom</a><a href="/#open-source">Open source</a><a href="/blog/">Writing</a><a href="/about/">About</a><div class="seg js-only" role="group" aria-label="Theme"><button type="button" data-look-set="system" aria-pressed="false">System</button><button type="button" data-look-set="paper" aria-pressed="false">Light</button><button type="button" data-look-set="night" aria-pressed="false">Dark</button></div></div></details></div></div></header>
 <!-- chrome:top:end -->
 <main id="main">
-<header class="project-hero wrap has-tile">
-  <span class="tile" aria-hidden="true">S</span>
-  <div>
-    <p class="eyebrow">In development · iPhone</p>
-    <h1>Five in a row.<br>Every stone has a character.</h1>
-    <p>A five-in-a-row game on a 15×15 board in 3D. Win with exactly five in a row or ten kills.</p>
-  </div>
-</header>
-<section class="project-content wrap">
-  <div class="card-grid">
-    <div class="card"><h2>Play against the AI</h2><p>Play against the built-in AI. More modes are being added.</p></div>
-    <div class="card"><h2>Eight stone classes, each with its own skill</h2><p>Swordman, Guard, Gunner, Monk, Assassin, Healer, Phalanx and Magician. Store a stone, swap, transform and use skills to turn a match.</p></div>
-    <div class="card"><h2>Touch controls</h2><p>A falling-through-the-clouds menu and touch controls: press, move, release.</p></div>
-  </div>
-</section>
-<section class="project-content wrap" id="rules">
-  <div class="card"><h2>How to win</h2><p>The board is 15×15. Win by placing exactly five stones in a row, or by reaching ten kills. Six or more in a row cannot be placed. Stones are drawn at random from eight classes, and each class has its own skill.</p></div>
-</section>
-<section class="project-content wrap">
-  <p class="small"><a href="/stonewars/support.html#contact">Support</a> · <a href="/stonewars/privacy.html">Privacy</a></p>
-</section>
+<header class="project-hero wrap"><span class="app-icon app-icon-hero"><img src="/assets/apps/stonewars/icon-216.webp" width="216" height="216" alt="" decoding="async"></span><h1>StoneWars</h1><p class="project-line">Five in a row on a 15×15 board in 3D. Eight classes of stone, each with its own skill.</p><p class="project-tag">In development, iPhone</p></header>
+<section class="split wrap" id="rules"><h2>How to win</h2><div class="split-body"><ol class="steps"><li>Play on a 15×15 board.</li><li>Stones are drawn at random from eight classes. You can store one or swap it.</li><li>Place exactly five in a row to win. Six or more cannot be placed.</li><li>Ten kills also win the match.</li></ol></div></section>
+<section class="split wrap"><h2>Eight classes</h2><div class="split-body"><p class="split-lead">Swordman, Guard, Gunner, Monk, Assassin, Healer, Phalanx and Magician. Each class has its own skill, so which stone you place matters as much as where you place it.</p></div></section>
+<section class="split wrap"><h2>Right now</h2><div class="split-body"><p class="split-lead">You can play against the built-in AI, and more modes are being added. StoneWars is still in development, so there is no download yet.</p><p class="links"><a class="text-link" href="/stonewars/support.html#contact">Contact us</a><a class="text-link" href="/stonewars/privacy.html">Privacy policy</a></p></div></section>
 </main>
 <!-- chrome:foot:start -->
-<footer class="foot"><div class="wrap"><div class="foot-grid">
-<div class="foot-brand"><a href="/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1c.4 5.6 2.6 8 11 11-8.4 3-10.6 5.4-11 11-.4-5.6-2.6-8-11-11 8.4-3 10.6-5.4 11-11z"/></svg>207 Studio</a><p>Software for making and teaching.</p></div>
-<nav class="foot-work" aria-label="Work"><h2>Work</h2><a href="/pairy/">Pairy</a><a href="https://chalkieboard.207studio.dev/" target="_blank" rel="noopener">Chalkieboard</a><a href="/checkyboard/">CheckyBoard</a><a href="/cool-kiwi/">Cool Kiwi</a><a href="/stonewars/">StoneWars</a><a href="/#workshop">Constellation</a><a href="/dekiduck/">Decky Duck</a><a href="/ttoryeot/">Ttoryeot</a></nav>
-<nav aria-label="Studio"><h2>Studio</h2><a href="/about/">About</a><a href="/blog/">Writing</a><a href="mailto:support@207studio.dev">Support</a><a href="/llms.txt">llms.txt</a></nav>
+<footer class="foot"><div class="wrap">
+<div class="foot-brand"><a class="foot-home" href="/"><span class="brand-mark"><img src="/assets/logo.svg" width="26" height="26" alt=""></span>207 Studio</a><p>An independent software studio in South Korea.</p><a class="foot-mail" href="mailto:support@207studio.dev">support@207studio.dev</a></div>
+<div class="foot-grid">
+<nav class="foot-work" aria-label="Apps"><h2>Apps</h2><a href="/ttoryeot/">Ttoryeot</a><a href="/constellation-app/">Constellation</a><a href="https://chalkieboard.207studio.dev/" target="_blank" rel="noopener">Chalkieboard</a><a href="/pairy/">Pairy</a><a href="/checkyboard/">CheckyBoard</a><a href="/stonewars/">StoneWars</a></nav>
+<nav aria-label="Ttoryeot Engine"><h2>Ttoryeot Engine</h2><a href="/ttoryeot/engine/">Server engine</a><a href="/ttoryeot/quote/">Get a quote</a><a href="/ttoryeot/#compare">Output comparison</a><a href="/ttoryeot/openapi.json">OpenAPI 3.1</a></nav>
+<nav aria-label="Studio"><h2>Studio</h2><a href="/#classroom">Classroom</a><a href="/#open-source">Open source</a><a href="/blog/">Writing</a><a href="/about/">About</a><a href="https://github.com/207studio" target="_blank" rel="noopener">GitHub</a><a href="/llms.txt">llms.txt</a></nav>
 <nav aria-label="Legal"><h2>Legal</h2><a href="/legal/privacy/">Privacy Policy</a><a href="/legal/terms/">Terms of Use</a><a href="/legal/refunds/">Refund Policy</a></nav>
-</div><div class="foot-bottom"><span>© 2026 207 Studio · South Korea</span><a href="/ko/" lang="ko" hreflang="ko">한국어</a></div></div></footer>
-<script src="/assets/site.js" defer></script>
+</div><div class="foot-bottom"><span>© 2026 207 Studio · South Korea</span><div class="seg js-only" role="group" aria-label="Theme"><button type="button" data-look-set="system" aria-pressed="false">System</button><button type="button" data-look-set="paper" aria-pressed="false">Light</button><button type="button" data-look-set="night" aria-pressed="false">Dark</button></div><a href="/ko/" lang="ko" hreflang="ko">한국어</a></div></div></footer>
+<script src="/assets/site.js?v=20261230-6" defer></script>
 <!-- chrome:foot:end -->
 </body>
 </html>
